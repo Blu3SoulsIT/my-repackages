@@ -50,7 +50,13 @@
               pkgs.writeShellApplication {
                 name = "update-all";
                 text = lib.concatStringsSep "\n" (
-                  lib.mapAttrsToList (name: pkg: ''
+                  [
+                    ''
+                      echo "Updating flake inputs"
+                      nix flake update
+                    ''
+                  ]
+                  ++ lib.mapAttrsToList (name: pkg: ''
                     echo "Running update script for: ${name}"
                     ${lib.getExe pkg.updateScript}
                   '') (lib.filterAttrs (n: v: v ? updateScript) config.packages)
