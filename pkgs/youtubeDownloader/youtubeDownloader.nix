@@ -21,8 +21,8 @@ buildDotnetModule (finalAttrs: {
     hash = "sha256-SzwRkbAvLUNb+7Ii00sVx7q0xw5HfmJq/VUax+RiWBc=";
   };
 
-  dotnet-sdk = dotnetCorePackages.sdk_10_0;
-  dotnet-runtime = dotnetCorePackages.runtime_10_0;
+  dotnet-sdk = dotnetCorePackages.sdk_11_0;
+  dotnet-runtime = dotnetCorePackages.runtime_11_0;
 
   projectFile = "YoutubeDownloader/YoutubeDownloader.csproj";
   nugetDeps = ./deps.json;
