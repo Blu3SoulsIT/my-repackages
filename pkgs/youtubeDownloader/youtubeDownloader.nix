@@ -13,12 +13,12 @@
 }:
 buildDotnetModule (finalAttrs: {
   pname = "youtubeDownloader";
-  version = "1.17.1";
+  version = "1.17.2";
   src = fetchFromGitHub {
     owner = "Tyrrrz";
     repo = "YoutubeDownloader";
     tag = finalAttrs.version;
-    hash = "sha256-SzwRkbAvLUNb+7Ii00sVx7q0xw5HfmJq/VUax+RiWBc=";
+    hash = "sha256-HwgV61vzIKYKyK784IbKTrNn/wDkzw70wg/eYYfZwxY=";
   };
 
   dotnet-sdk = dotnetCorePackages.sdk_11_0;
