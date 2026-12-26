@@ -41,6 +41,7 @@
             gwtoolbox = pkgs.callPackage ./pkgs/gwtoolbox/gwtoolbox.nix { };
             nuclear = pkgs.callPackage ./pkgs/nuclear/nuclear.nix { };
             star-strings = pkgs.callPackage ./pkgs/star-strings/star-strings.nix { };
+            verse-mfd = pkgs.callPackage ./pkgs/verse-mfd/verse-mfd.nix { };
             youtubeDownloader = pkgs.callPackage ./pkgs/youtubeDownloader/youtubeDownloader.nix { };
           };
 
