@@ -1,5 +1,5 @@
 {
-  description = "Software that I like to use.";
+  description = "Software I repackaged.";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
