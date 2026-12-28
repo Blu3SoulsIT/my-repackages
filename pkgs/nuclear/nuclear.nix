@@ -10,12 +10,12 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "nuclear";
-  version = "1.59.0";
+  version = "1.59.1";
 
   # nix-update can now easily find and update this!
   src = fetchurl {
     url = "https://github.com/nukeop/nuclear/releases/download/player@${finalAttrs.version}/nuclear_${finalAttrs.version}_amd64.deb";
-    hash = "sha256-SnhL//gLPjenbDP0sSBSceGDCoOz26b/bS5WejJuhTI=";
+    hash = "sha256-vMyU0tgvZkuszvqcGgwk3FCimvImjk/203C8t4tZ70Q=";
   };
 
   dontUnpack = true;
