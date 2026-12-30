@@ -9,11 +9,11 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "gwtoolbox";
-  version = "8.34_Release";
+  version = "8.35_Release";
 
   src = fetchurl {
     url = "https://github.com/gwdevhub/GWToolboxpp/releases/download/${finalAttrs.version}/GWToolbox.exe";
-    hash = "sha256-7gzmT154xIIbcllQ9Ept+iFLPrZE+0tE+d7R9H01OJc=";
+    hash = "sha256-oVdZC5B0GpWCM50S93jIieVJl/B50hfIsbClePezzwQ=";
   };
 
   dontUnpack = true;
