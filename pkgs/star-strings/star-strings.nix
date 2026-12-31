@@ -7,13 +7,13 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "star-strings";
-  version = "latest-unstable-2026-12-19";
+  version = "latest-unstable-2026-12-30";
 
   src = fetchFromGitHub {
     owner = "MrKraken";
     repo = "StarStrings";
-    rev = "5fedd3bbc5609d8fda20f8d1b4a4201530beef35";
-    hash = "sha256-iopiVf1W1VL3uuC4uek6ozBQRjSvWRyngsGeWuipuDw=";
+    rev = "4513dc4636a7bfe1d93fda8555978fc0b3239200";
+    hash = "sha256-0f1r8o8T+dc4k6cpLYJtl6RogIRSxzTR+WXUJSO/PXY=";
   };
 
   installPhase = ''
