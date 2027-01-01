@@ -8,4 +8,5 @@ in
   star-strings = pkgs.callPackage ./pkgs/star-strings/star-strings.nix { };
   gwtoolbox = pkgs.callPackage ./pkgs/gwtoolbox/gwtoolbox.nix { };
   nuclear = pkgs.callPackage ./pkgs/nuclear/nuclear.nix { };
+  verse-mfd = pkgs.callPackage ./pkgs/verse-mfd/verse-mfd.nix { };
 }
